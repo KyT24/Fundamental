@@ -1,0 +1,22 @@
+<script>
+
+    const productsName = ['Indomie Goreng', 'Pepsodent', 'Cheetos'];
+    const productsPrice = [3100, 19000, 11000];
+    const productsStock = [20, 130, 300];
+
+    let printproducts = '';
+
+    let choice = parseInt(prompt('Enter the product number you want info on:'));
+
+    while (isNaN(choice) || choice < 1 || choice > productsName.length) {
+        choice = parseInt(prompt('Invalid input. Enter a valid product number:'));
+    }
+
+    let index = choice - 1;
+    alert(
+        'Product: ' + productsName[index] + '\n' +
+        'Price: Rp' + productsPrice[index] + '\n' +
+        'Stock: ' + productsStock[index]
+    );
+
+</script>
